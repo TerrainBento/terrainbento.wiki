@@ -1,4 +1,4 @@
-![](terrainbento/docs/terrainbento_logo.png)
+![](https://raw.githubusercontent.com/TerrainBento/terrainbento/master/docs/terrainbento_logo_with_name.png)
 
 [Website](http://terrainbento.github.io) | 
 [Documentation](http://terrainbento.readthedocs.io/en/latest/) |
