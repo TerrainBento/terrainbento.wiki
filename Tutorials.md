@@ -1,1 +1,0 @@
-Tutorials and tests are in [this repository](https://github.com/TerrainBento/examples_tests_and_tutorials).
