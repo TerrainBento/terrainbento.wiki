@@ -1,7 +1,3 @@
-![](https://raw.githubusercontent.com/TerrainBento/terrainbento/master/docs/terrainbento_logo_with_name.png)
-
-***
-
 Welcome to the terrainbento wiki.
 
 The package [API Documentation](http://terrainbento.readthedocs.io/en/latest/) is available on ReadTheDocs. 
